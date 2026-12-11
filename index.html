@@ -1761,7 +1761,7 @@
         min-width: 0;
       }
 
-      .kol-main .media:first-child {
+      .kol-main > button.media:first-child {
         width: min(26vh, 210px);
         height: min(48vh, 420px);
       }
@@ -2146,7 +2146,7 @@
         grid-template-columns: minmax(90px, 0.48fr) minmax(92px, 0.42fr);
       }
 
-      .kol-main .media:first-child {
+      .kol-main > button.media:first-child {
         width: auto;
         height: min(25vh, 220px);
       }
@@ -2290,7 +2290,7 @@
         "work process";
     }
 
-    #case-aigc .aigc-pair > .phone-media:first-child {
+    #case-aigc .aigc-pair > .media-sound-frame:first-child {
       grid-area: work;
     }
 
@@ -2879,7 +2879,7 @@
         gap: 12px !important;
       }
 
-      #case-kol .kol-main .media:first-child,
+      #case-kol .kol-main > button.media:first-child,
       #case-kol .kol-main .phone-media {
         width: 100% !important;
         min-width: 0;
@@ -2887,7 +2887,7 @@
         aspect-ratio: 9 / 16 !important;
       }
 
-      #case-kol .kol-main .media:first-child img,
+      #case-kol .kol-main > button.media:first-child img,
       #case-kol .kol-main .phone-media video {
         object-fit: cover !important;
         object-position: center;
@@ -3069,14 +3069,14 @@
         gap: 16px !important;
       }
 
-      #case-kol .kol-main .media:first-child,
+      #case-kol .kol-main > button.media:first-child,
       #case-kol .kol-main .phone-media {
         width: 100% !important;
         min-width: 0;
         aspect-ratio: 9 / 16;
       }
 
-      #case-kol .kol-main .media:first-child img,
+      #case-kol .kol-main > button.media:first-child img,
       #case-kol .kol-main .phone-media video {
         object-fit: contain !important;
         object-position: center;
@@ -3444,7 +3444,7 @@
         width: 100%;
       }
 
-      #case-kol .kol-main .media:first-child,
+      #case-kol .kol-main > button.media:first-child,
       #case-kol .kol-main .phone-media {
         width: 100% !important;
         min-width: 0;
@@ -3569,7 +3569,7 @@
       align-items: stretch;
     }
 
-    #case-aigc .aigc-pair > .phone-media:first-child {
+    #case-aigc .aigc-pair > .media-sound-frame:first-child {
       grid-area: work;
       width: min(100%, 210px) !important;
       height: 100% !important;
@@ -3605,7 +3605,7 @@
       align-items: start !important;
     }
 
-    #case-kol .kol-main .media:first-child,
+    #case-kol .kol-main > button.media:first-child,
     #case-kol .kol-main .phone-media {
       width: 100% !important;
       max-width: 190px;
@@ -3659,7 +3659,7 @@
         gap: 8px;
       }
 
-      #case-aigc .aigc-pair > .phone-media:first-child {
+      #case-aigc .aigc-pair > .media-sound-frame:first-child {
         width: min(100%, 118px) !important;
         height: auto !important;
       }
@@ -3668,7 +3668,7 @@
         width: min(100%, 360px) !important;
       }
 
-      #case-kol .kol-main .media:first-child,
+      #case-kol .kol-main > button.media:first-child,
       #case-kol .kol-main .phone-media {
         max-width: 158px;
       }
@@ -3699,11 +3699,11 @@
     }
   </style>
 <style>
-.scene.fh{display:block;padding:0;background:#15101a;color:#fff1e5}.fh-scroll{height:100%;overflow:auto;padding:65px clamp(16px,7vw,100px) 55px;scroll-padding-top:60px}.fh-body{max-width:1080px;margin:auto;line-height:1.65}.fh-body nav{position:sticky;top:0;z-index:3;display:flex;flex-wrap:wrap;gap:8px 20px;padding:10px 0;background:#15101a;border-bottom:1px solid #674455;margin-bottom:20px}.fh-body a,.fh-body small{color:#ffd197}.fh-body a{text-decoration:underline}.fh-body section{margin-bottom:clamp(48px,8vw,95px)}.fh-body h2{font-size:clamp(26px,4.4vw,54px);line-height:1.12;margin:12px 0 18px}.fh-body h3{font-size:clamp(18px,2.4vw,28px);margin:0 0 10px;line-height:1.3}.fh-body p{margin:0 0 14px}.fh-body article{min-width:0;background:#241a2a;border:1px solid #583e4e;border-radius:14px;margin-top:16px;padding:clamp(14px,3vw,30px)}.fh-body .fh-focus{border-color:#cf9b80}.fh-body figure{margin:12px 0}.fh-body figcaption{font-size:.88rem;color:#e2c7c7;padding:7px 0}.fh-body video,.fh-body img{display:block;width:100%;object-fit:contain;background:#0c0910;border-radius:9px}.fh-body video{max-height:70svh}.fh-body #film{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:10px 30px;align-items:start}.fh-body #film>video{grid-column:1;grid-row:1/span 2;align-self:center}.fh-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.fh-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.fh-grid img,.fh-board{aspect-ratio:16/10}.fh-board{background:#442d39;border-radius:9px;color:#ffd197;display:grid;place-content:center;text-align:center}.fh-board svg{width:min(30vw,260px)}.fh-grid.cards :is(video,img){aspect-ratio:4/5;margin-bottom:12px}.fh-table{max-width:100%;overflow-x:auto;margin:15px 0}.fh-table table{width:100%;min-width:440px;text-align:left;border-collapse:collapse}.fh-table caption{background:#49303c;padding:8px;text-align:left;color:#ffd197;font-weight:bold}.fh-table :is(th,td){padding:8px;border-bottom:1px solid #674455}.fh-row{padding:11px 0;border-bottom:1px solid #674455}.fh-row ol{padding:0;margin:8px 0;list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.fh-row li{background:#38343e;border-radius:5px;padding:8px 4px;text-align:center;font-size:.86rem;overflow-wrap:anywhere}.fh-row .hi{background:#ffd197;color:#261820}.fh-row .removed{border:1px dashed #d59da5;background:transparent}.fh-body ul{padding-left:1.25em}
+.scene.fh{display:block;padding:0;background:#15101a;color:#fff1e5}.fh-scroll{height:100%;overflow:auto;padding:65px clamp(16px,7vw,100px) 55px;scroll-padding-top:60px}.fh-body{max-width:1080px;margin:auto;line-height:1.65}.fh-body nav{position:sticky;top:0;z-index:3;display:flex;flex-wrap:wrap;gap:8px 20px;padding:10px 0;background:#15101a;border-bottom:1px solid #674455;margin-bottom:20px}.fh-body a,.fh-body small{color:#ffd197}.fh-body a{text-decoration:underline}.fh-body section{margin-bottom:clamp(48px,8vw,95px)}.fh-body h2{font-size:clamp(26px,4.4vw,54px);line-height:1.12;margin:12px 0 18px}.fh-body h3{font-size:clamp(18px,2.4vw,28px);margin:0 0 10px;line-height:1.3}.fh-body p{margin:0 0 14px}.fh-body article{min-width:0;background:#241a2a;border:1px solid #583e4e;border-radius:14px;margin-top:16px;padding:clamp(14px,3vw,30px)}.fh-body .fh-focus{border-color:#cf9b80}.fh-body figure{margin:12px 0}.fh-body figcaption{font-size:.88rem;color:#e2c7c7;padding:7px 0}.fh-body video,.fh-body img{display:block;width:100%;object-fit:contain;background:#0c0910;border-radius:9px}.fh-body video{max-height:70svh}.fh-body #film{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:10px 30px;align-items:start}.fh-body #film>.fh-sound-frame{grid-column:1;grid-row:1/span 2;align-self:center}.fh-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.fh-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.fh-grid img,.fh-board{aspect-ratio:16/10}.fh-board{background:#442d39;border-radius:9px;color:#ffd197;display:grid;place-content:center;text-align:center}.fh-board svg{width:min(30vw,260px)}.fh-grid.cards :is(video,img){aspect-ratio:4/5;margin-bottom:12px}.fh-table{max-width:100%;overflow-x:auto;margin:15px 0}.fh-table table{width:100%;min-width:440px;text-align:left;border-collapse:collapse}.fh-table caption{background:#49303c;padding:8px;text-align:left;color:#ffd197;font-weight:bold}.fh-table :is(th,td){padding:8px;border-bottom:1px solid #674455}.fh-row{padding:11px 0;border-bottom:1px solid #674455}.fh-row ol{padding:0;margin:8px 0;list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.fh-row li{background:#38343e;border-radius:5px;padding:8px 4px;text-align:center;font-size:.86rem;overflow-wrap:anywhere}.fh-row .hi{background:#ffd197;color:#261820}.fh-row .removed{border:1px dashed #d59da5;background:transparent}.fh-body ul{padding-left:1.25em}
 @media(max-width:650px){.fh-body #film{display:flex;flex-direction:column}.fh-body .cards{grid-template-columns:1fr}.fh-row ol{grid-template-columns:repeat(3,minmax(0,1fr))}.fh-body nav{gap:8px 12px;font-size:.85rem}}
 </style>
 <style>
-.fh-body :is(img,video){width:auto;height:auto;max-width:100%;max-height:none;aspect-ratio:auto;background:none;margin-inline:auto}.fh-body #film>video,.fh-escape-layout>video{width:auto;max-height:72svh}.fh-renovation video,.fh-renovation img{max-height:62svh}.fh-renovation{grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:start}.fh-references,.fh-sequence{align-items:start}.fh-sequence figure{display:grid;justify-items:center;text-align:center}.fh-root{text-align:center;color:#ffd197;font-weight:700;padding:12px;border:1px solid #a67873;border-radius:12px;width:fit-content;margin:auto}.fh-branches{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1fr);gap:16px;align-items:start;position:relative;padding-top:26px}.fh-branches::before{content:'';position:absolute;top:13px;inset-inline:14%;border-top:1px solid #a67873}.fh-branches article{position:relative;margin:0}.fh-branches article::before,.fh-root::after{content:'';position:absolute;bottom:100%;left:50%;height:13px;border-left:1px solid #a67873}.fh-root{position:relative}.fh-root::after{top:100%;bottom:auto}.fh-branches video{max-height:54svh}.fh-escape-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:30px;align-items:start}.fh-escape-layout>video{grid-column:1;grid-row:1/span 2;align-self:start}.fh-body #explorations{margin-bottom:0}
+.fh-body :is(img,video){width:auto;height:auto;max-width:100%;max-height:none;aspect-ratio:auto;background:none;margin-inline:auto}.fh-body #film>.fh-sound-frame>video,.fh-escape-layout>.fh-sound-frame>video{width:auto;max-height:72svh}.fh-renovation video,.fh-renovation img{max-height:62svh}.fh-renovation{grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:start}.fh-references,.fh-sequence{align-items:start}.fh-sequence figure{display:grid;justify-items:center;text-align:center}.fh-root{text-align:center;color:#ffd197;font-weight:700;padding:12px;border:1px solid #a67873;border-radius:12px;width:fit-content;margin:auto}.fh-branches{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1fr);gap:16px;align-items:start;position:relative;padding-top:26px}.fh-branches::before{content:'';position:absolute;top:13px;inset-inline:14%;border-top:1px solid #a67873}.fh-branches article{position:relative;margin:0}.fh-branches article::before,.fh-root::after{content:'';position:absolute;bottom:100%;left:50%;height:13px;border-left:1px solid #a67873}.fh-root{position:relative}.fh-root::after{top:100%;bottom:auto}.fh-branches video{max-height:54svh}.fh-escape-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:30px;align-items:start}.fh-escape-layout>.fh-sound-frame{grid-column:1;grid-row:1/span 2;align-self:start}.fh-body #explorations{margin-bottom:0}
 @media(max-width:650px){.fh-branches{grid-template-columns:1fr;padding:0 0 0 15px;margin-top:16px;border-left:1px solid #a67873}.fh-branches::before,.fh-root::after{display:none}.fh-branches article::before{top:24px;left:-16px;width:15px;height:0;border:0;border-top:1px solid #a67873}.fh-renovation{grid-template-columns:1fr}.fh-escape-layout{display:flex;flex-direction:column;gap:16px}.fh-sequence figcaption{font-size:.75rem}}
 </style>
 <style>
@@ -3728,7 +3728,7 @@
 .fh-demo::before{display:none}
 @media(min-width:801px){.fh-explore-layout{grid-template-columns:minmax(0,1fr) minmax(150px,24%);grid-template-rows:1fr auto 1fr}.fh-directions,.fh-directions .fh-branches{display:contents}.fh-directions .fh-root{grid-area:2/1;align-self:center;width:27%}.fh-directions .fh-branches article{grid-column:1;width:calc(73% - 42px);justify-self:end;align-self:center}.fh-directions article:nth-child(1){grid-row:1}.fh-directions article:nth-child(2){grid-row:2}.fh-directions article:nth-child(3){grid-row:3}.fh-explore-layout{row-gap:12px;position:relative}.fh-directions .fh-branches article::before{width:21px;left:-21px}.fh-directions .fh-root::after{width:21px}.fh-directions .fh-branches article:nth-child(2)::before{width:42px;left:-42px}.fh-directions .fh-branches article:nth-child(2)::after{content:'';position:absolute;top:50%;left:100%;width:32px;border-top:1px solid #a67873}.fh-body .fh-demo{grid-area:1/2/4;align-self:center}}
 @media(max-width:800px){.fh-directions .fh-branches article:nth-child(2) a{display:inline-block}}
-:is(#film,.fh-escape-layout) .fh-film-details{min-width:0} :is(#film,.fh-escape-layout) .fh-film-details p{margin:0} :is(#film,.fh-escape-layout) .fh-film-process{margin:16px 0 0;padding-top:10px;border-top:1px solid #674455} :is(#film,.fh-escape-layout) .fh-film-process figcaption{color:#ffd197;font-weight:700;padding:0 0 8px} :is(#film,.fh-escape-layout) .fh-film-process video{width:100%;aspect-ratio:16/9;background:#0c0910} @media(min-width:651px){.fh-body #film{grid-template-rows:auto 1fr} .fh-body #film>video{align-self:start}} @media(max-width:650px){:is(#film,.fh-escape-layout) .fh-film-details{width:100%}}
+:is(#film,.fh-escape-layout) .fh-film-details{min-width:0} :is(#film,.fh-escape-layout) .fh-film-details p{margin:0} :is(#film,.fh-escape-layout) .fh-film-process{margin:16px 0 0;padding-top:10px;border-top:1px solid #674455} :is(#film,.fh-escape-layout) .fh-film-process figcaption{color:#ffd197;font-weight:700;padding:0 0 8px} :is(#film,.fh-escape-layout) .fh-film-process video{width:100%;aspect-ratio:16/9;background:#0c0910} @media(min-width:651px){.fh-body #film{grid-template-rows:auto 1fr} .fh-body #film>.fh-sound-frame{align-self:start}} @media(max-width:650px){:is(#film,.fh-escape-layout) .fh-film-details{width:100%}}
 .scene.fh{background:radial-gradient(ellipse at 12% 18%,#48303c 0%,transparent 52%),linear-gradient(135deg,#211626,#15101a 68%)}
 .fh-scroll{background-image:linear-gradient(#ffd19709 1px,transparent 1px),linear-gradient(90deg,#ffd19709 1px,transparent 1px);background-size:36px 36px}
 .fh-body nav{background:#1e1524}.fh-body #film header small,.fh-escape-layout header small{display:inline-flex;align-items:center;gap:10px;letter-spacing:.08em}.fh-body #film header small::before,.fh-escape-layout header small::before{content:'';width:24px;border-top:1px solid currentColor}
@@ -3770,6 +3770,28 @@
 #family-hotel #film .fh-film-process video{background:#102a28}
 #family-hotel #film .fh-film-process .media-label{background:#12332dec;color:#edfdf8;border-color:#648f84}
 </style>
+<style>
+.sound-hint{display:block;padding:3px 4px 0;text-align:right;color:var(--fh-muted,var(--muted,#e2c7c7));font-size:.68rem;line-height:1.25}
+.fh-sound-frame{width:fit-content;max-width:100%;min-width:0;margin-inline:auto}
+.fh-demo .fh-sound-frame{width:100%}
+</style>
+<style>
+.media-sound-frame{min-width:0;max-width:100%;justify-self:center}
+.media-sound-frame > .media{display:block}
+#case-tvc .video-duo > .media-sound-frame{width:min(100%,390px)}
+#case-aigc .aigc-pair > .media-sound-frame{display:grid;grid-template-rows:minmax(0,1fr) auto;max-height:100%}
+#case-aigc .media-sound-frame > .media{width:100%;height:100%;min-height:0;aspect-ratio:auto}
+#case-kol .kol-main > .media-sound-frame{display:grid;justify-items:center;width:100%}
+#case-kol .media-sound-frame > .sound-hint{width:min(100%,190px)}
+@media(max-width:650px){#case-kol .media-sound-frame > .sound-hint{width:min(100%,158px)}}
+#hero .cover-intro{width:min(100%,880px);margin:auto;padding:24px 0;color:#f9f2e9}
+.cover-kicker{display:block;font-size:.75rem;letter-spacing:.22em;color:#9de1dc}
+#hero .cover-intro h1{margin:.18em 0 .15em;font-size:clamp(3.6rem,11vw,9rem);font-weight:750;line-height:1.02;letter-spacing:-.06em}
+.cover-title{margin:0;font-size:clamp(1.2rem,3vw,2.1rem);letter-spacing:.04em}
+.cover-focus{margin:1.1rem 0 0;font-size:clamp(.8rem,1.25vw,1rem);color:#c7bfcf}
+body:has(#hero.is-active) .ambient{background:radial-gradient(ellipse at 74% 36%,#29425c,transparent 65%),#101d30}
+body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opacity:0}
+</style>
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
@@ -3790,30 +3812,18 @@
   <nav class="scene-rail" id="sceneRail" aria-label="模块导航"></nav>
 
   <main class="deck" id="deck">
-    <section class="scene is-active" id="hero" data-title="朱亦凡｜海外广告创意作品集" data-accent="#49f3ff" data-hot="#ff5b6c" data-bg="#09070f" data-bg2="#26113a" data-screen-label="01">
-      <div class="hero-grid">
-        <div class="scene-copy">
-          <span class="scene-kicker">Campaign Reel</span>
-          <h1 class="hero-name">朱亦凡</h1>
-        </div>
-        <div class="hero-data" aria-label="作品集数据概览">
-          <div class="hero-chip"><span class="card-label">Scope</span><b>多类型</b><span>视频 / 轮播 / 静态</span></div>
-          <div class="hero-chip"><span class="card-label">Impact</span><b>多爆款</b><span>爆款内容稳定输出</span></div>
-          <div class="hero-chip"><span class="card-label">Workflow</span><b>AIGC</b><span>从0开始全流程</span></div>
-          <div class="hero-chip"><span class="card-label">Purchase</span><b>5.78</b><span>Purchase ROAS</span></div>
-        </div>
-        <div class="hero-abilities scene-stage" aria-label="能力概览">
-          <div class="ability-track" data-index="05" data-label="Creative" style="--fill: 100%;"><strong>海外广告素材内容</strong><span>脚本、剪辑、卖点转译与投放节奏</span></div>
-          <div class="ability-track" data-index="06" data-label="AIGC" style="--fill: 100%;"><strong>AIGC辅助创作</strong><span>生成素材、配音尾卡与版本扩展</span></div>
-          <div class="ability-track" data-index="07" data-label="Data" style="--fill: 100%;"><strong>数据敏感度</strong><span>用 CTR、CPC、ROAS 判断创意方向</span></div>
-          <div class="ability-track" data-index="08" data-label="Reuse" style="--fill: 100%;"><strong>创意拆解与复用</strong><span>沉淀钩子、结构、素材与复盘方法</span></div>
-        </div>
+    <section class="scene is-active" id="hero" data-title="朱亦凡｜海外广告创意作品集" data-accent="#a5d8ff" data-hot="#a7bfdf" data-bg="#101d30" data-bg2="#29425c" data-screen-label="01">
+      <div class="cover-intro">
+        <span class="cover-kicker">AD CREATIVE PORTFOLIO</span>
+        <h1>朱亦凡</h1>
+        <p class="cover-title">海外广告创意作品集</p>
+        <p class="cover-focus">创意策划 · 视频制作 · 投放复盘</p>
       </div>
     </section>
 
 <section class="scene fh" id="family-hotel" data-title="Family Hotel" data-accent="#a8f4dc" data-hot="#d0fff1" data-bg="#102a28" data-bg2="#24574f" data-screen-label="02"><div class="fh-scroll" tabindex="0"><div class="fh-body">
 <nav aria-label="Family Hotel 章节"><a href="#film">主片</a><a href="#breakdown">成片拆解</a><a href="#iteration">数据复盘</a><a href="#explorations">创意延展</a></nav>
-<section id="film"><header><h2 class="scene-title long" data-ghost="Family Hotel">Family Hotel｜<br>悬疑</h2><p>海外休闲 IAP 手游 · 买量视频创意案例</p></header><video controls playsinline muted preload='auto' aria-label='悬疑-成片' src='videos/Game-Hotel-悬疑-成片.mp4'></video><div class="fh-film-details"><p><strong>个人独立</strong>策划与制作<br>创意策划 / 脚本分镜 / 视频制作 / 素材分析与迭代设计<br>制作工具：Codex（GPT）、即梦</p><figure class="fh-film-process"><figcaption class="media-label" id="fh-process-label">制作过程</figcaption><video controls playsinline muted preload="auto" aria-labelledby="fh-process-label" src="videos/Game-Hotel-悬疑-制作过程.mp4"></video></figure></div></section>
+<section id="film"><header><h2 class="scene-title long" data-ghost="Family Hotel">Family Hotel｜<br>悬疑</h2><p>海外休闲 IAP 手游 · 买量视频创意案例</p></header><div class="fh-sound-frame"><video controls playsinline muted preload='auto' aria-label='悬疑-成片' src='videos/Game-Hotel-悬疑-成片.mp4'></video><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div><div class="fh-film-details"><p><strong>个人独立</strong>策划与制作<br>创意策划 / 脚本分镜 / 视频制作 / 素材分析与迭代设计<br>制作工具：Codex（GPT）、即梦</p><figure class="fh-film-process"><figcaption class="media-label" id="fh-process-label">制作过程</figcaption><video controls playsinline muted preload="auto" aria-labelledby="fh-process-label" src="videos/Game-Hotel-悬疑-制作过程.mp4"></video></figure></div></section>
 <section id="breakdown"><h2>成片拆解</h2><article class="fh-opening"><div class="fh-grid fh-references"><div><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-开头参考1.png' alt='开头参考1'><figcaption>《Merge Mansion》开头参考</figcaption></figure><img loading='lazy' src='videos/Game-Hotel-悬疑-开头参考2.png' alt='开头参考2'></div></div><div class="fh-opening-copy"><h3>警情开场，亲和画风</h3><div><strong>悬疑开场</strong><p>警灯和警笛先交代异常，寻人信息再揭晓：失踪的是她的家人。</p></div><div><strong>美术参考</strong><p>人物与旅馆参考《Love &amp; Pies》的休闲经营画风，保留亲和感。</p></div></div></article><article><h3>翻动营业牌，旅馆同步焕新</h3><p>前景翻牌，背景完成粉刷、除尘与陈设。牌面翻正时亮灯，一声提示音把改造的结束和营业的开始落在同一拍。</p><div class="fh-grid fh-renovation"><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-改造参考.png' alt='改造参考'><figcaption>常规改造参考：<br>用光波、灰尘等特效直接过渡改造前后的变化。</figcaption></figure><figure><video controls playsinline muted preload='auto' aria-label='悬疑-营业牌-逐步改造' src='videos/Game-Hotel-悬疑-营业牌-逐步改造.mp4'></video><figcaption>翻牌开业：前景动作与背景焕新同步。</figcaption></figure></div></article><article><h3>从接待客人，到打听线索</h3><p>登记和金币交代了经营玩法。女主随后向旅客打听家人的下落，神秘客人的出现才有了铺垫。</p><div class="fh-grid three fh-sequence"><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-经营循环.png' alt='经营循环'><figcaption>01 · 经营循环</figcaption></figure><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-拿寻人启事询问.png' alt='拿寻人启事询问'><figcaption>02 · 拿寻人启事询问</figcaption></figure><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-神秘客人提供线索.png' alt='神秘客人提供线索'><figcaption>03 · 神秘客人提供线索</figcaption></figure></div></article></section>
 <section id="iteration"><h2>数据分析与优化迭代</h2><p>以下以英文信息流素材为例。开场与结尾使用模拟数据演示判断；中段保留成片基准，展示尚待验证的剪法。我的复盘落点是下一条素材怎么做，而不是如何分配投放预算。</p>
 <article><h3>1｜开场：警灯首帧 or 失踪信息先行</h3><p>A 从警灯切入，再揭示全家失踪；B 从寻人启事上的全家福切入，把失踪信息放到第一句字幕。</p><p><small>模拟对照：B +960 次点击 / +5 次安装</small></p><div class='fh-table' tabindex='0' role='region' aria-label='开场对照'><table><caption>模拟数据 · 开场对照</caption><thead><tr><th scope='col'>各 12 万次曝光</th><th scope='col'>A · 警灯先行</th><th scope='col'>B · 失踪先行</th></tr></thead><tbody><tr><th scope='row'>目的地 CTR</th><td>1.80%</td><td>2.60%</td></tr><tr><th scope='row'>安装数</th><td>432</td><td>437</td></tr><tr><th scope='row'>IPM（每千次曝光安装数）</th><td>3.60</td><td>3.64</td></tr></tbody></table></div><p><b>下一剪：保留警灯首帧，只提前第一句字幕。</b> B 多了 960 次点击，却只多了 5 次安装，不足以说明整套新开场更好。下一版拆开「首帧画面」和「信息时机」：用 2 秒播放率看是否更能留住观看，用 IPM 看安装效率是否也有改善。</p></article>
@@ -3823,8 +3833,8 @@
 <article><h3>悬疑寻人</h3><small>已完成 · 本案主片</small><p>经营行为推动调查。</p><a href="#film">↑ 回看主片</a></article>
 <article><h3>亲情修复</h3><small>片段 Demo</small><p>用四份晚餐表达家庭牵挂，情感需要更多铺垫。</p><a href="#family-demo">观看 Demo</a></article>
 <article><h3>选项逃脱</h3><small>已完成 · 独立成片</small><p>连续解困推动观看，也更容易建立逃生玩法预期。</p><a href="#hotel-escape">↓ 继续下滑，观看逃脱成片</a></article>
-</div></div><figure class="fh-demo" id="family-demo"><figcaption>亲情修复 · Demo</figcaption><video controls playsinline muted preload='auto' aria-label='悬疑-亲情温暖方向' src='videos/Game-Hotel-悬疑-亲情温暖方向.mp4'></video></figure></div></section></div></div></section>
-<section class="scene fh" id="hotel-escape" data-title="Family Hotel｜选项逃脱" data-accent="#a3e9ff" data-hot="#c0f4bc" data-bg="#0d2639" data-bg2="#175b68" data-screen-label="03"><div class="fh-scroll" tabindex="0"><div class="fh-body"><section class="fh-escape-layout"><header><h2 class="scene-title long" data-ghost="Family Hotel">Family Hotel｜<br>选项逃脱</h2><p>海外休闲 IAP 手游 · 买量视频创意案例</p></header><video controls playsinline muted preload='auto' aria-label='休闲逃脱-成片' src='videos/Game-Hotel-休闲逃脱-成片.mp4'></video><div class="fh-film-details"><p><strong>个人独立</strong>策划与制作<br>创意策划 / 脚本分镜 / 视频制作 / 素材分析与迭代设计<br>制作工具：Codex（GPT）、即梦</p><figure class="fh-film-process"><figcaption class="media-label" id="fh-escape-process-label">制作过程</figcaption><video controls playsinline muted preload="auto" aria-labelledby="fh-escape-process-label" src="videos/Game-Hotel-逃脱-制作过程.mp4"></video></figure></div></section></div></div></section>
+</div></div><figure class="fh-demo" id="family-demo"><figcaption>亲情修复 · Demo</figcaption><div class="fh-sound-frame"><video controls playsinline muted preload='auto' aria-label='悬疑-亲情温暖方向' src='videos/Game-Hotel-悬疑-亲情温暖方向.mp4'></video><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div></figure></div></section></div></div></section>
+<section class="scene fh" id="hotel-escape" data-title="Family Hotel｜选项逃脱" data-accent="#a3e9ff" data-hot="#c0f4bc" data-bg="#0d2639" data-bg2="#175b68" data-screen-label="03"><div class="fh-scroll" tabindex="0"><div class="fh-body"><section class="fh-escape-layout"><header><h2 class="scene-title long" data-ghost="Family Hotel">Family Hotel｜<br>选项逃脱</h2><p>海外休闲 IAP 手游 · 买量视频创意案例</p></header><div class="fh-sound-frame"><video controls playsinline muted preload='auto' aria-label='休闲逃脱-成片' src='videos/Game-Hotel-休闲逃脱-成片.mp4'></video><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div><div class="fh-film-details"><p><strong>个人独立</strong>策划与制作<br>创意策划 / 脚本分镜 / 视频制作 / 素材分析与迭代设计<br>制作工具：Codex（GPT）、即梦</p><figure class="fh-film-process"><figcaption class="media-label" id="fh-escape-process-label">制作过程</figcaption><video controls playsinline muted preload="auto" aria-labelledby="fh-escape-process-label" src="videos/Game-Hotel-逃脱-制作过程.mp4"></video></figure></div></section></div></div></section>
     <section class="scene" id="case-aigc" data-loading-group="priority" data-title="AIGC视频" data-accent="#a77dff" data-hot="#49f3ff" data-bg="#0a0714" data-bg2="#26144a" data-screen-label="04">
       <div class="scene__inner">
         <div class="scene-copy">
@@ -3838,11 +3848,11 @@
         </div>
         <div class="scene-stage aigc-lab">
           <div class="aigc-pair">
-            <div class="media phone-media" data-media-state="pending"><span class="media-label">AI游戏</span><video controls playsinline muted preload="none"><source src="videos/AIGC-女性向3D.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
+            <div class="media-sound-frame"><div class="media phone-media" data-media-state="pending"><span class="media-label">AI游戏</span><video controls playsinline muted preload="none"><source src="videos/AIGC-女性向3D.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
             <div class="media phone-media process-media" data-media-state="pending"><span class="media-label">制作过程</span><video controls playsinline muted preload="none"><source src="videos/AIGC-女性向3D-制作过程.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
           </div>
           <div class="aigc-pair">
-            <div class="media phone-media" data-media-state="pending"><span class="media-label">AI短剧</span><video controls playsinline muted preload="none"><source src="videos/AIGC-爱情小说.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
+            <div class="media-sound-frame"><div class="media phone-media" data-media-state="pending"><span class="media-label">AI短剧</span><video controls playsinline muted preload="none"><source src="videos/AIGC-爱情小说.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
             <div class="media phone-media process-media" data-media-state="pending"><span class="media-label">制作过程</span><video controls playsinline muted preload="none"><source src="videos/AIGC-爱情小说-制作过程.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
           </div>
         </div>
@@ -3860,8 +3870,8 @@
         </div>
         <div class="scene-stage tvc-stack">
           <div class="video-duo">
-            <div class="media contain" data-media-state="pending"><span class="media-label">TVC_1</span><video controls playsinline muted preload="none"><source src="videos/Meta-GentleBands-TVC-1.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
-            <div class="media contain" data-media-state="pending"><span class="media-label">TVC_2</span><video controls playsinline muted preload="none"><source src="videos/Meta-GentleBands-TVC-2.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
+            <div class="media-sound-frame"><div class="media contain" data-media-state="pending"><span class="media-label">TVC_1</span><video controls playsinline muted preload="none"><source src="videos/Meta-GentleBands-TVC-1.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
+            <div class="media-sound-frame"><div class="media contain" data-media-state="pending"><span class="media-label">TVC_2</span><video controls playsinline muted preload="none"><source src="videos/Meta-GentleBands-TVC-2.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
           </div>
         </div>
       </div>
@@ -3877,7 +3887,7 @@
           </div>
         </div>
         <div class="scene-stage theater">
-          <div class="media contain" data-media-state="pending"><span class="media-label">TVC_3</span><video controls playsinline muted preload="none"><source src="videos/Meta-GentleBands-TVC-3.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
+          <div class="media-sound-frame"><div class="media contain" data-media-state="pending"><span class="media-label">TVC_3</span><video controls playsinline muted preload="none"><source src="videos/Meta-GentleBands-TVC-3.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
         </div>
       </div>
     </section>
@@ -3891,7 +3901,7 @@
           <div class="metric-field">
             <div class="metric" style="--fill: 100%;"><span class="metric-value">150万+</span><span class="metric-label">单条最高播放</span></div>
             <div class="metric" style="--fill: 78%;"><span class="metric-value">578K</span><span class="metric-label">系列高播放</span></div>
-            <div class="metric" style="--fill: 86%;"><span class="metric-value">TOP</span><span class="metric-label">入选月度广告素材</span></div>
+            <div class="metric" style="--fill: 86%;"><span class="metric-value">TOP 10</span><span class="metric-label">均进入各自活动的转化前 10</span></div>
           </div>
         </div>
         <div class="scene-stage trip-wall">
@@ -3944,13 +3954,13 @@
           <div class="metric-field">
             <div class="metric" style="--fill: 100%;"><span class="metric-value">380万</span><span class="metric-label">播放量</span></div>
             <div class="metric" style="--fill: 86%;"><span class="metric-value">323K</span><span class="metric-label">互动量</span></div>
-            <div class="metric" style="--fill: 64%;"><span class="metric-value">0付费</span><span class="metric-label">产品置换合作</span></div>
+            <div class="metric" style="--fill: 64%;"><span class="metric-value">自然流</span><span class="metric-label">产品置换合作</span></div>
           </div>
         </div>
         <div class="scene-stage kol-grid">
           <div class="kol-main">
             <button class="media contain" type="button" data-modal-src="KOL/TikTok-iLAND-KOL-播放量.png"><span class="media-label">播放量</span><img src="KOL/TikTok-iLAND-KOL-播放量.png" alt="TikTok iLAND KOL 播放量截图"></button>
-            <div class="media phone-media contain" data-media-state="pending"><span class="media-label">合作视频</span><video controls playsinline muted preload="none"><source src="KOL/TikTok-iLAND-KOL-合作视频.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
+            <div class="media-sound-frame"><div class="media phone-media contain" data-media-state="pending"><span class="media-label">合作视频</span><video controls playsinline muted preload="none"><source src="KOL/TikTok-iLAND-KOL-合作视频.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
           </div>
           <button class="media contain kol-engagement" type="button" data-modal-src="KOL/TikTok-iLAND-KOL-互动量.png"><span class="media-label">互动量</span><img src="KOL/TikTok-iLAND-KOL-互动量.png" alt="TikTok iLAND KOL 互动量截图"></button>
         </div>
@@ -3990,14 +4000,14 @@
       </div>
     </section>
 
-    <section class="scene" id="case-community" data-title="朱亦凡" data-accent="#49f3ff" data-hot="#fff1d6" data-bg="#071011" data-bg2="#0b3033" data-screen-label="11">
+    <section class="scene" id="case-community" data-title="朱亦凡" data-accent="#ffd2a6" data-hot="#d49c7d" data-bg="#221719" data-bg2="#50312b" data-screen-label="11">
       <div class="scene__inner full end-scene">
         <div class="end-shell">
           <div class="end-rings" aria-hidden="true"></div>
           <span class="end-kicker">THE END</span>
           <h2 class="end-name">朱亦凡</h2>
           <p class="end-note">海外广告创意 / AIGC</p>
-          <p class="end-thanks">谢谢你看完了</p>
+          <p class="end-thanks">谢谢你的耐心观看</p>
           <div class="end-strip" aria-hidden="true">
             <span>AD CREATIVE</span>
             <span>EDITING</span>
