@@ -3630,6 +3630,7 @@
     }
 
     #case-community .end-shell {
+      background: linear-gradient(145deg, #271d37, #0d0a13) !important;
       place-self: center !important;
       min-height: auto !important;
       padding: clamp(18px, 3vw, 32px) !important;
@@ -3697,7 +3698,33 @@
         filter: none !important;
       }
     }
-  </style>
+
+    :is(#hero, #family-hotel, #case-community).scene.is-active {
+      background:
+        repeating-linear-gradient(96deg, transparent 0 35px, #e4efff12 35px 36px),
+        repeating-linear-gradient(5deg, transparent 0 35px, #e4efff10 35px 36px),
+        radial-gradient(ellipse at 16% 18%, var(--wash-left), transparent 55%),
+        radial-gradient(ellipse at 87% 21%, var(--wash-right), transparent 54%),
+        linear-gradient(140deg, var(--base-start), var(--base-end)) !important;
+    }
+    :is(#hero, #family-hotel) { --base-start: #204365; --base-end: #1e3058; --wash-left: #458bc785; --wash-right: #8182d973; }
+    #case-community { --base-start: #281b3b; --base-end: #231b3c; --wash-left: #7053a57a; --wash-right: #385e896e; }
+    #family-hotel { --fh-muted: #c8e2f7; --fh-line: #628cb3; --fh-panel: #315779; --fh-module: #406b91; }
+    #family-hotel .fh-body nav a { background: #244c70; border-color: #75b3de; color: #eef8ff; }
+    #family-hotel .fh-body nav a:is(:hover,:focus-visible), #family-hotel .fh-table thead { background: #38688f; border-color: #9cdcff; }
+    #family-hotel #film .fh-film-process .media-label { background: #274a6a; color: #edf7ff; border-color: #739fc4; }
+    #case-community .end-shell { background: transparent !important; border: 0; box-shadow: none; }
+    #case-community .end-shell::before, #case-community .end-shell::after { display: none; }
+    #case-trip .metric .metric-conversion { font-size: clamp(15px, 2.15vw, 30px); line-height: 1.2; }
+#family-hotel .fh-body :is(article, .fh-film-details, .fh-root, .fh-table caption, .fh-table thead, .fh-row li, .fh-opening-copy > div) {
+  background: rgba(127, 174, 225, .15);
+  border: 1px solid rgba(188, 222, 255, .24);
+  border-radius: 10px;
+  backdrop-filter: blur(14px);
+}
+#family-hotel #film .fh-film-details { padding: 14px; }
+#family-hotel .fh-body nav a { background: rgba(68, 117, 164, .45); }
+</style>
 <style>
 .scene.fh{display:block;padding:0;background:#15101a;color:#fff1e5}.fh-scroll{height:100%;overflow:auto;padding:65px clamp(16px,7vw,100px) 55px;scroll-padding-top:60px}.fh-body{max-width:1080px;margin:auto;line-height:1.65}.fh-body nav{position:sticky;top:0;z-index:3;display:flex;flex-wrap:wrap;gap:8px 20px;padding:10px 0;background:#15101a;border-bottom:1px solid #674455;margin-bottom:20px}.fh-body a,.fh-body small{color:#ffd197}.fh-body a{text-decoration:underline}.fh-body section{margin-bottom:clamp(48px,8vw,95px)}.fh-body h2{font-size:clamp(26px,4.4vw,54px);line-height:1.12;margin:12px 0 18px}.fh-body h3{font-size:clamp(18px,2.4vw,28px);margin:0 0 10px;line-height:1.3}.fh-body p{margin:0 0 14px}.fh-body article{min-width:0;background:#241a2a;border:1px solid #583e4e;border-radius:14px;margin-top:16px;padding:clamp(14px,3vw,30px)}.fh-body .fh-focus{border-color:#cf9b80}.fh-body figure{margin:12px 0}.fh-body figcaption{font-size:.88rem;color:#e2c7c7;padding:7px 0}.fh-body video,.fh-body img{display:block;width:100%;object-fit:contain;background:#0c0910;border-radius:9px}.fh-body video{max-height:70svh}.fh-body #film{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:10px 30px;align-items:start}.fh-body #film>.fh-sound-frame{grid-column:1;grid-row:1/span 2;align-self:center}.fh-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.fh-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.fh-grid img,.fh-board{aspect-ratio:16/10}.fh-board{background:#442d39;border-radius:9px;color:#ffd197;display:grid;place-content:center;text-align:center}.fh-board svg{width:min(30vw,260px)}.fh-grid.cards :is(video,img){aspect-ratio:4/5;margin-bottom:12px}.fh-table{max-width:100%;overflow-x:auto;margin:15px 0}.fh-table table{width:100%;min-width:440px;text-align:left;border-collapse:collapse}.fh-table caption{background:#49303c;padding:8px;text-align:left;color:#ffd197;font-weight:bold}.fh-table :is(th,td){padding:8px;border-bottom:1px solid #674455}.fh-row{padding:11px 0;border-bottom:1px solid #674455}.fh-row ol{padding:0;margin:8px 0;list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.fh-row li{background:#38343e;border-radius:5px;padding:8px 4px;text-align:center;font-size:.86rem;overflow-wrap:anywhere}.fh-row .hi{background:#ffd197;color:#261820}.fh-row .removed{border:1px dashed #d59da5;background:transparent}.fh-body ul{padding-left:1.25em}
 @media(max-width:650px){.fh-body #film{display:flex;flex-direction:column}.fh-body .cards{grid-template-columns:1fr}.fh-row ol{grid-template-columns:repeat(3,minmax(0,1fr))}.fh-body nav{gap:8px 12px;font-size:.85rem}}
@@ -3750,25 +3777,25 @@
 @media(min-width:801px){.fh-explore-layout{--fh-demo-gap:clamp(38px,6vw,86px);column-gap:var(--fh-demo-gap)}.fh-directions .fh-branches{grid-auto-rows:1fr}.fh-directions .fh-branches article:nth-child(2)::after{display:block;width:var(--fh-demo-gap);border-color:var(--accent)}}
 @media(max-width:800px){.fh-body .fh-demo::before{display:block;border-color:var(--accent)}.fh-explore-layout{position:relative}.fh-directions .fh-branches article:nth-child(2)::after{content:'';display:block;position:absolute;left:100%;right:auto;top:50%;width:8px;border-top:1px solid var(--accent)}}
 .fh-body h2.scene-title.long{line-height:.92;letter-spacing:-.045em;margin:0 0 14px;font-size:clamp(30px,4.5vw,64px)} 
-#family-hotel{color:#edfdf8;--fh-muted:#c6e5dc;--fh-line:#497c72;--fh-panel:#193d37;--fh-module:#28544b}
-#family-hotel .scene-title{color:#edfdf8}
+#family-hotel{color:#f7efff;--fh-muted:#c8e2f7;--fh-line:#628cb3;--fh-panel:#315779;--fh-module:#406b91}
+#family-hotel .scene-title{color:#f7efff}
 #family-hotel .fh-body :is(figcaption,p small){color:var(--fh-muted)}
 #family-hotel .fh-body nav{gap:8px;padding:4px 0;background:none;border:0;backdrop-filter:none;pointer-events:none}
-#family-hotel .fh-body nav a{display:inline-flex;align-items:center;min-height:38px;padding:4px 12px;border:1px solid #a8f4dc4d;border-radius:8px;background:#123c35a6;color:#e1fff5;text-decoration:none;backdrop-filter:blur(14px);pointer-events:auto}
-#family-hotel .fh-body nav a:is(:hover,:focus-visible){background:#285f53e0;border-color:#a8f4dc}
+#family-hotel .fh-body nav a{display:inline-flex;align-items:center;min-height:38px;padding:4px 12px;border:1px solid #75b3de;border-radius:8px;background:#244c70;color:#eef8ff;text-decoration:none;backdrop-filter:blur(14px);pointer-events:auto}
+#family-hotel .fh-body nav a:is(:hover,:focus-visible){background:#38688f;border-color:#9cdcff}
 #family-hotel .fh-body nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #family-hotel .fh-body article{background:var(--fh-panel);border-color:var(--fh-line)}
-#family-hotel .fh-body .fh-focus{border-color:#76b8a9}
-#family-hotel .fh-table caption,#family-hotel .fh-row li{background:var(--fh-module);color:#edfdf8}
-#family-hotel .fh-table thead{background:#214942;color:var(--accent)}
+#family-hotel .fh-body .fh-focus{border-color:#ab8bd6}
+#family-hotel .fh-table caption,#family-hotel .fh-row li{background:var(--fh-module);color:#f7efff}
+#family-hotel .fh-table thead{background:#302042;color:var(--accent)}
 #family-hotel .fh-table :is(th,td),#family-hotel .fh-row{border-color:var(--fh-line)}
-#family-hotel .fh-row .hi{background:var(--accent);color:#133830}
-#family-hotel .fh-row .removed{background:transparent;border-color:#80aa9f;color:var(--fh-muted)}
+#family-hotel .fh-row .hi{background:var(--accent);color:#211331}
+#family-hotel .fh-row .removed{background:transparent;border-color:#a189bf;color:var(--fh-muted)}
 #family-hotel .fh-root{background:var(--fh-panel);color:var(--accent);border-color:var(--fh-line)}
 #family-hotel .fh-root::after,#family-hotel .fh-branches::before,#family-hotel .fh-branches article::before{border-color:var(--fh-line)}
-#family-hotel .fh-body :is(.fh-sequence img,.fh-opening .fh-references img){background:#102a28}
-#family-hotel #film .fh-film-process video{background:#102a28}
-#family-hotel #film .fh-film-process .media-label{background:#12332dec;color:#edfdf8;border-color:#648f84}
+#family-hotel .fh-body :is(.fh-sequence img,.fh-opening .fh-references img){background:#0a0714}
+#family-hotel #film .fh-film-process video{background:#0a0714}
+#family-hotel #film .fh-film-process .media-label{background:#28193bec;color:#f7efff;border-color:#8668aa}
 </style>
 <style>
 .sound-hint{display:block;padding:3px 4px 0;text-align:right;color:var(--fh-muted,var(--muted,#e2c7c7));font-size:.68rem;line-height:1.25}
@@ -3812,7 +3839,7 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
   <nav class="scene-rail" id="sceneRail" aria-label="模块导航"></nav>
 
   <main class="deck" id="deck">
-    <section class="scene is-active" id="hero" data-title="朱亦凡｜海外广告创意作品集" data-accent="#a5d8ff" data-hot="#a7bfdf" data-bg="#101d30" data-bg2="#29425c" data-screen-label="01">
+    <section class="scene is-active" id="hero" data-title="朱亦凡｜海外广告创意作品集" data-accent="#a5d8ff" data-hot="#a7bfdf" data-bg="#1a3658" data-bg2="#365e8a" data-screen-label="01">
       <div class="cover-intro">
         <span class="cover-kicker">AD CREATIVE PORTFOLIO</span>
         <h1>朱亦凡</h1>
@@ -3821,21 +3848,17 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
       </div>
     </section>
 
-<section class="scene fh" id="family-hotel" data-title="Family Hotel" data-accent="#a8f4dc" data-hot="#d0fff1" data-bg="#102a28" data-bg2="#24574f" data-screen-label="02"><div class="fh-scroll" tabindex="0"><div class="fh-body">
-<nav aria-label="Family Hotel 章节"><a href="#film">主片</a><a href="#breakdown">成片拆解</a><a href="#iteration">数据复盘</a><a href="#explorations">创意延展</a></nav>
-<section id="film"><header><h2 class="scene-title long" data-ghost="Family Hotel">Family Hotel｜<br>悬疑</h2><p>海外休闲 IAP 手游 · 买量视频创意案例</p></header><div class="fh-sound-frame"><video controls playsinline muted preload='auto' aria-label='悬疑-成片' src='videos/Game-Hotel-悬疑-成片.mp4'></video><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div><div class="fh-film-details"><p><strong>个人独立</strong>策划与制作<br>创意策划 / 脚本分镜 / 视频制作 / 素材分析与迭代设计<br>制作工具：Codex（GPT）、即梦</p><figure class="fh-film-process"><figcaption class="media-label" id="fh-process-label">制作过程</figcaption><video controls playsinline muted preload="auto" aria-labelledby="fh-process-label" src="videos/Game-Hotel-悬疑-制作过程.mp4"></video></figure></div></section>
-<section id="breakdown"><h2>成片拆解</h2><article class="fh-opening"><div class="fh-grid fh-references"><div><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-开头参考1.png' alt='开头参考1'><figcaption>《Merge Mansion》开头参考</figcaption></figure><img loading='lazy' src='videos/Game-Hotel-悬疑-开头参考2.png' alt='开头参考2'></div></div><div class="fh-opening-copy"><h3>警情开场，亲和画风</h3><div><strong>悬疑开场</strong><p>警灯和警笛先交代异常，寻人信息再揭晓：失踪的是她的家人。</p></div><div><strong>美术参考</strong><p>人物与旅馆参考《Love &amp; Pies》的休闲经营画风，保留亲和感。</p></div></div></article><article><h3>翻动营业牌，旅馆同步焕新</h3><p>前景翻牌，背景完成粉刷、除尘与陈设。牌面翻正时亮灯，一声提示音把改造的结束和营业的开始落在同一拍。</p><div class="fh-grid fh-renovation"><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-改造参考.png' alt='改造参考'><figcaption>常规改造参考：<br>用光波、灰尘等特效直接过渡改造前后的变化。</figcaption></figure><figure><video controls playsinline muted preload='auto' aria-label='悬疑-营业牌-逐步改造' src='videos/Game-Hotel-悬疑-营业牌-逐步改造.mp4'></video><figcaption>翻牌开业：前景动作与背景焕新同步。</figcaption></figure></div></article><article><h3>从接待客人，到打听线索</h3><p>登记和金币交代了经营玩法。女主随后向旅客打听家人的下落，神秘客人的出现才有了铺垫。</p><div class="fh-grid three fh-sequence"><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-经营循环.png' alt='经营循环'><figcaption>01 · 经营循环</figcaption></figure><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-拿寻人启事询问.png' alt='拿寻人启事询问'><figcaption>02 · 拿寻人启事询问</figcaption></figure><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-神秘客人提供线索.png' alt='神秘客人提供线索'><figcaption>03 · 神秘客人提供线索</figcaption></figure></div></article></section>
-<section id="iteration"><h2>数据分析与优化迭代</h2><p>以下以英文信息流素材为例。开场与结尾使用模拟数据演示判断；中段保留成片基准，展示尚待验证的剪法。我的复盘落点是下一条素材怎么做，而不是如何分配投放预算。</p>
-<article><h3>1｜开场：警灯首帧 or 失踪信息先行</h3><p>A 从警灯切入，再揭示全家失踪；B 从寻人启事上的全家福切入，把失踪信息放到第一句字幕。</p><p><small>模拟对照：B +960 次点击 / +5 次安装</small></p><div class='fh-table' tabindex='0' role='region' aria-label='开场对照'><table><caption>模拟数据 · 开场对照</caption><thead><tr><th scope='col'>各 12 万次曝光</th><th scope='col'>A · 警灯先行</th><th scope='col'>B · 失踪先行</th></tr></thead><tbody><tr><th scope='row'>目的地 CTR</th><td>1.80%</td><td>2.60%</td></tr><tr><th scope='row'>安装数</th><td>432</td><td>437</td></tr><tr><th scope='row'>IPM（每千次曝光安装数）</th><td>3.60</td><td>3.64</td></tr></tbody></table></div><p><b>下一剪：保留警灯首帧，只提前第一句字幕。</b> B 多了 960 次点击，却只多了 5 次安装，不足以说明整套新开场更好。下一版拆开「首帧画面」和「信息时机」：用 2 秒播放率看是否更能留住观看，用 IPM 看安装效率是否也有改善。</p></article>
-<article class="fh-focus"><h3>2｜中段：剧情精简 or 经营强化</h3><figure><figcaption>镜头顺序示意，非等比例时间轴</figcaption><div class="fh-row"><b>现有主片</b><ol><li>翻牌开业</li><li>客人走向前台</li><li>登记</li><li>金币反馈</li><li>拿寻人启事询问</li><li>神秘客人出现</li></ol><p>客人走到前台，让观众看到旅馆开门后有人来住。登记和金币交代经营，女主顺势拿出寻人启事，向住客打听家人的下落。</p></div><div class="fh-row"><b>拟剪 ①｜剧情精简版</b><ol><li>翻牌开业</li><li class="hi">拿寻人启事询问</li><li>神秘客人出现</li></ol><p>这一版省略整段经营。营业牌一翻正，就切到女主举着寻人启事向客人询问，让观众更早明白她为什么重新开业。</p></div><div class="fh-row"><b>拟剪 ②｜经营强化版</b><ol><li>翻牌开业</li><li>客人走向前台</li><li class="hi">显示状态栏和金币栏</li><li class="hi">确认需求、选房</li><li class="hi">办理入住、金币入账</li><li>举启事询问，神秘客人出现</li></ol><p>接待开始时亮出旅馆状态栏和金币栏。比如客人想住安静的双人房，还问是否含早餐。女主说明旅馆不提供餐食，再从空房中选一间符合要求的房，确认入住。画面显示房态更新和金币入账，女主随后拿出寻人启事。</p></div></figure><p><b>如何验证：</b>以现有主片为基准，三条保持开场、结尾和 CTA 一致，记录各自片长。对齐观看曲线上的翻牌和举启事时点，比较区间流失、IPM、D7 留存和 D7 IAP ROAS。精简版若减少流失且安装与回收持平，可沿用直进剧情的剪法；强化版若在选房时流失增加但回收更高，下一剪缩短房间界面的停留，保留需求、选房和入账。</p></article>
-<article><h3>3｜结尾：门锁 or 旅馆前台</h3><p><b>A · 危险收尾：</b>电话警告后房门反锁，最后停在门锁。</p><p><b>B · 经营追查：</b>保留锁门声，最后切回前台登记簿与钥匙，配文 <b>“Run the hotel. Find your family.”</b></p><p>模拟对照中两版结尾等长，使用相同的 Play Now 按钮。</p><div class='fh-table' tabindex='0' role='region' aria-label='结尾对照'><table><caption>模拟数据 · 结尾对照</caption><thead><tr><th scope='col'>指标</th><th scope='col'>A · 危险收尾</th><th scope='col'>B · 经营追查</th></tr></thead><tbody><tr><th scope='row'>CPI</th><td>$2.00</td><td>$2.40</td></tr><tr><th scope='row'>D1 / D3 / D7 留存率</th><td>32% / 20% / 12%</td><td>37% / 25% / 17%</td></tr><tr><th scope='row'>D7 累计付费率</th><td>2.0%</td><td>3.2%</td></tr><tr><th scope='row'>D7 ARPPU</th><td>$20</td><td>$20</td></tr><tr><th scope='row'>D7 IAP ROAS</th><td>20%</td><td>26.7%</td></tr><tr><th scope='row'>D30 IAP ROAS</th><td>50%</td><td>70%</td></tr></tbody></table></div><p><small>留存按归因安装用户计算，Dn 指第 n 天回访；付费率按去重付费用户计算；IAP ROAS 为对应期限内累计归因内购毛收入 ÷ 广告花费，不含广告变现。仅比较已走满对应观察期的用户组。数据用于模拟分析，不代表真实成绩或盈利结论。</small></p><p><b>我从数据里读到什么：</b>B 的安装贵了 20%，但每位付费玩家的平均收入相同，而付费玩家占比更高。以 D7 为例，B 每安装带来约 $0.64 内购收入（3.2% × $20），高于 A 的 $0.40。这解释了为什么 CPI 更高，ROAS 反而更好。对内容迭代而言，值得继续做的是「悬疑收尾，但让经营玩法仍然可见」，而不是单纯追求更便宜的安装。</p><p><b>下一剪：</b>保留电话警告和锁门声，固定英文文案与按钮，只替换最后一个画面：门锁，或登记簿与钥匙。在相同投放条件下对照 CPI、D7 付费率和 D7 IAP ROAS，待观察期走满再看 D30 回收。若前台尾帧在安装成本更高的情况下仍带来更高回收，下一版沿用前台画面。</p></article></section>
+<section class="scene fh" id="family-hotel" data-title="Family Hotel" data-accent="#8bd6ff" data-hot="#adc3ff" data-bg="#132f50" data-bg2="#282344" data-screen-label="02"><div class="fh-scroll" tabindex="0"><div class="fh-body">
+<nav aria-label="Family Hotel 章节"><a href="#film">主片</a><a href="#breakdown">成片拆解</a><a href="#explorations">创意延展</a></nav>
+<section id="film"><header><h2 class="scene-title long" data-ghost="Family Hotel">Family Hotel｜<br>悬疑</h2><p>海外休闲 IAP 手游 · 买量视频创意案例</p></header><div class="fh-sound-frame"><video controls playsinline muted preload="none" aria-label='悬疑-成片' data-src='videos/Game-Hotel-悬疑-成片.mp4'></video><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div><div class="fh-film-details"><p><strong>个人独立</strong>策划与制作<br>创意策划 / 脚本分镜 / 视频制作 / 素材分析与迭代设计<br>制作工具：Codex（GPT）、即梦</p><figure class="fh-film-process"><figcaption class="media-label" id="fh-process-label">制作过程</figcaption><video controls playsinline muted preload="none" aria-labelledby="fh-process-label" data-src="videos/Game-Hotel-悬疑-制作过程.mp4"></video></figure></div></section>
+<section id="breakdown"><h2>成片拆解</h2><article class="fh-opening"><div class="fh-grid fh-references"><div><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-开头参考1.png' alt='开头参考1'><figcaption>《Merge Mansion》开头参考</figcaption></figure><img loading='lazy' src='videos/Game-Hotel-悬疑-开头参考2.png' alt='开头参考2'></div></div><div class="fh-opening-copy"><h3>警情开场，亲和画风</h3><div><strong>悬疑开场</strong><p>警灯和警笛先交代异常，寻人信息再揭晓：失踪的是她的家人。</p></div><div><strong>美术参考</strong><p>人物与旅馆参考《Love &amp; Pies》的休闲经营画风，保留亲和感。</p></div></div></article><article><h3>翻动营业牌，旅馆同步焕新</h3><p>前景翻牌，背景完成粉刷、除尘与陈设。牌面翻正时亮灯，一声提示音把改造的结束和营业的开始落在同一拍。</p><div class="fh-grid fh-renovation"><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-改造参考.png' alt='改造参考'><figcaption>常规改造参考：<br>用光波、灰尘等特效直接过渡改造前后的变化。</figcaption></figure><figure><video controls playsinline muted preload="none" aria-label='悬疑-营业牌-逐步改造' data-src='videos/Game-Hotel-悬疑-营业牌-逐步改造.mp4'></video><figcaption>翻牌开业：前景动作与背景焕新同步。</figcaption></figure></div></article><article><h3>从接待客人，到打听线索</h3><p>登记和金币交代了经营玩法。女主随后向旅客打听家人的下落，神秘客人的出现才有了铺垫。</p><div class="fh-grid three fh-sequence"><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-经营循环.png' alt='经营循环'><figcaption>01 · 经营循环</figcaption></figure><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-拿寻人启事询问.png' alt='拿寻人启事询问'><figcaption>02 · 拿寻人启事询问</figcaption></figure><figure><img loading='lazy' src='videos/Game-Hotel-悬疑-神秘客人提供线索.png' alt='神秘客人提供线索'><figcaption>03 · 神秘客人提供线索</figcaption></figure></div></article></section>
 <section id="explorations"><h2>创意延展</h2><div class="fh-explore-layout"><div class="fh-directions"><div class="fh-root">Family Hotel<br>三种创意方向</div><div class="fh-branches">
 <article><h3>悬疑寻人</h3><small>已完成 · 本案主片</small><p>经营行为推动调查。</p><a href="#film">↑ 回看主片</a></article>
 <article><h3>亲情修复</h3><small>片段 Demo</small><p>用四份晚餐表达家庭牵挂，情感需要更多铺垫。</p><a href="#family-demo">观看 Demo</a></article>
 <article><h3>选项逃脱</h3><small>已完成 · 独立成片</small><p>连续解困推动观看，也更容易建立逃生玩法预期。</p><a href="#hotel-escape">↓ 继续下滑，观看逃脱成片</a></article>
-</div></div><figure class="fh-demo" id="family-demo"><figcaption>亲情修复 · Demo</figcaption><div class="fh-sound-frame"><video controls playsinline muted preload='auto' aria-label='悬疑-亲情温暖方向' src='videos/Game-Hotel-悬疑-亲情温暖方向.mp4'></video><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div></figure></div></section></div></div></section>
-<section class="scene fh" id="hotel-escape" data-title="Family Hotel｜选项逃脱" data-accent="#a3e9ff" data-hot="#c0f4bc" data-bg="#0d2639" data-bg2="#175b68" data-screen-label="03"><div class="fh-scroll" tabindex="0"><div class="fh-body"><section class="fh-escape-layout"><header><h2 class="scene-title long" data-ghost="Family Hotel">Family Hotel｜<br>选项逃脱</h2><p>海外休闲 IAP 手游 · 买量视频创意案例</p></header><div class="fh-sound-frame"><video controls playsinline muted preload='auto' aria-label='休闲逃脱-成片' src='videos/Game-Hotel-休闲逃脱-成片.mp4'></video><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div><div class="fh-film-details"><p><strong>个人独立</strong>策划与制作<br>创意策划 / 脚本分镜 / 视频制作 / 素材分析与迭代设计<br>制作工具：Codex（GPT）、即梦</p><figure class="fh-film-process"><figcaption class="media-label" id="fh-escape-process-label">制作过程</figcaption><video controls playsinline muted preload="auto" aria-labelledby="fh-escape-process-label" src="videos/Game-Hotel-逃脱-制作过程.mp4"></video></figure></div></section></div></div></section>
-    <section class="scene" id="case-aigc" data-loading-group="priority" data-title="AIGC视频" data-accent="#a77dff" data-hot="#49f3ff" data-bg="#0a0714" data-bg2="#26144a" data-screen-label="04">
+</div></div><figure class="fh-demo" id="family-demo"><figcaption>亲情修复 · Demo</figcaption><div class="fh-sound-frame"><video controls playsinline muted preload="none" aria-label='悬疑-亲情温暖方向' data-src='videos/Game-Hotel-悬疑-亲情温暖方向.mp4'></video><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div></figure></div></section></div></div></section>
+<section class="scene fh" id="hotel-escape" data-title="Family Hotel｜选项逃脱" data-accent="#a3e9ff" data-hot="#c0f4bc" data-bg="#0d2639" data-bg2="#175b68" data-screen-label="03"><div class="fh-scroll" tabindex="0"><div class="fh-body"><section class="fh-escape-layout"><header><h2 class="scene-title long" data-ghost="Family Hotel">Family Hotel｜<br>选项逃脱</h2><p>海外休闲 IAP 手游 · 买量视频创意案例</p></header><div class="fh-sound-frame"><video controls playsinline muted preload="none" aria-label='休闲逃脱-成片' data-src='videos/Game-Hotel-休闲逃脱-成片.mp4'></video><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div><div class="fh-film-details"><p><strong>个人独立</strong>策划与制作<br>创意策划 / 脚本分镜 / 视频制作 / 素材分析与迭代设计<br>制作工具：Codex（GPT）、即梦</p><figure class="fh-film-process"><figcaption class="media-label" id="fh-escape-process-label">制作过程</figcaption><video controls playsinline muted preload="none" aria-labelledby="fh-escape-process-label" data-src="videos/Game-Hotel-逃脱-制作过程.mp4"></video></figure></div></section></div></div></section>
+    <section class="scene" id="case-aigc" data-title="AIGC视频" data-accent="#c6bcff" data-hot="#a7a7ee" data-bg="#1b1934" data-bg2="#35315d" data-screen-label="04">
       <div class="scene__inner">
         <div class="scene-copy">
           <span class="scene-kicker">Generate / Edit / Land</span>
@@ -3848,51 +3871,18 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
         </div>
         <div class="scene-stage aigc-lab">
           <div class="aigc-pair">
-            <div class="media-sound-frame"><div class="media phone-media" data-media-state="pending"><span class="media-label">AI游戏</span><video controls playsinline muted preload="none"><source src="videos/AIGC-女性向3D.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
-            <div class="media phone-media process-media" data-media-state="pending"><span class="media-label">制作过程</span><video controls playsinline muted preload="none"><source src="videos/AIGC-女性向3D-制作过程.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
+            <div class="media-sound-frame"><div class="media phone-media" data-media-state="pending"><span class="media-label">AI游戏</span><video controls playsinline muted preload="none"><source data-src="videos/AIGC-女性向3D.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
+            <div class="media phone-media process-media" data-media-state="pending"><span class="media-label">制作过程</span><video controls playsinline muted preload="none"><source data-src="videos/AIGC-女性向3D-制作过程.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
           </div>
           <div class="aigc-pair">
-            <div class="media-sound-frame"><div class="media phone-media" data-media-state="pending"><span class="media-label">AI短剧</span><video controls playsinline muted preload="none"><source src="videos/AIGC-爱情小说.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
-            <div class="media phone-media process-media" data-media-state="pending"><span class="media-label">制作过程</span><video controls playsinline muted preload="none"><source src="videos/AIGC-爱情小说-制作过程.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
+            <div class="media-sound-frame"><div class="media phone-media" data-media-state="pending"><span class="media-label">AI短剧</span><video controls playsinline muted preload="none"><source data-src="videos/AIGC-爱情小说.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
+            <div class="media phone-media process-media" data-media-state="pending"><span class="media-label">制作过程</span><video controls playsinline muted preload="none"><source data-src="videos/AIGC-爱情小说-制作过程.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="scene" id="case-tvc" data-loading-group="priority" data-title="GentleBands TVC" data-accent="#ff5b6c" data-hot="#fff1d6" data-bg="#10070d" data-bg2="#35111c" data-screen-label="05">
-      <div class="scene__inner">
-        <div class="scene-copy">
-          <span class="scene-kicker">Meta / Google Pmax</span>
-          <h2 class="scene-title long" data-ghost="GentleBands">GentleBands TVC</h2>
-          <div class="metric-field">
-            <div class="metric" style="--fill: 96%;"><span class="metric-value">5.78</span><span class="metric-label">Purchase ROAS，公司均值的 3 倍</span></div>
-          </div>
-        </div>
-        <div class="scene-stage tvc-stack">
-          <div class="video-duo">
-            <div class="media-sound-frame"><div class="media contain" data-media-state="pending"><span class="media-label">TVC_1</span><video controls playsinline muted preload="none"><source src="videos/Meta-GentleBands-TVC-1.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
-            <div class="media-sound-frame"><div class="media contain" data-media-state="pending"><span class="media-label">TVC_2</span><video controls playsinline muted preload="none"><source src="videos/Meta-GentleBands-TVC-2.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="scene" id="case-damascus" data-loading-group="priority" data-title="大马士革钢材质广告" data-accent="#d8ff5c" data-hot="#ff5b6c" data-bg="#101006" data-bg2="#302a08" data-screen-label="06">
-      <div class="scene__inner">
-        <div class="scene-copy">
-          <span class="scene-kicker">Product Story</span>
-          <h2 class="scene-title long" data-ghost="材质广告">大马士革钢<br>材质广告</h2>
-          <div class="metric-field">
-            <div class="metric" style="--fill: 86%;"><span class="metric-value">4.58</span><span class="metric-label">Purchase ROAS，公司均值的 2.35 倍</span></div>
-          </div>
-        </div>
-        <div class="scene-stage theater">
-          <div class="media-sound-frame"><div class="media contain" data-media-state="pending"><span class="media-label">TVC_3</span><video controls playsinline muted preload="none"><source src="videos/Meta-GentleBands-TVC-3.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="scene" id="case-trip" data-title="Meta广告 APP推广" data-accent="#49f3ff" data-hot="#d8ff5c" data-bg="#061017" data-bg2="#063148" data-screen-label="07">
+    <section class="scene" id="case-trip" data-title="Meta广告 APP推广" data-accent="#8ce0d8" data-hot="#bedce5" data-bg="#10292f" data-bg2="#244c55" data-screen-label="05">
       <div class="scene__inner">
         <div class="scene-copy">
           <span class="scene-kicker">Instagram Growth</span>
@@ -3901,7 +3891,7 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
           <div class="metric-field">
             <div class="metric" style="--fill: 100%;"><span class="metric-value">150万+</span><span class="metric-label">单条最高播放</span></div>
             <div class="metric" style="--fill: 78%;"><span class="metric-value">578K</span><span class="metric-label">系列高播放</span></div>
-            <div class="metric" style="--fill: 86%;"><span class="metric-value">TOP 10</span><span class="metric-label">均进入各自活动的转化前 10</span></div>
+            <div class="metric" style="--fill: 86%;"><span class="metric-value metric-conversion">转化前十</span><span class="metric-label">均进入各自活动</span></div>
           </div>
         </div>
         <div class="scene-stage trip-wall">
@@ -3913,40 +3903,25 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
       </div>
     </section>
 
-    <section class="scene" id="case-emotion" data-title="用创意开拓新受众" data-accent="#fff1d6" data-hot="#ff5b6c" data-bg="#120b09" data-bg2="#3b2014" data-screen-label="08">
+    <section class="scene" id="case-tvc" data-title="GentleBands TVC" data-accent="#ff5b6c" data-hot="#fff1d6" data-bg="#10070d" data-bg2="#35111c" data-screen-label="06">
       <div class="scene__inner">
         <div class="scene-copy">
-          <span class="scene-kicker">Carousel Creative</span>
-          <h2 class="scene-title long" data-ghost="新受众">用创意开拓新受众</h2>
-          <p class="scene-note">不沿用常规的送礼、结婚主题</p>
+          <span class="scene-kicker">Meta / Google Pmax</span>
+          <h2 class="scene-title long" data-ghost="GentleBands">GentleBands TVC</h2>
           <div class="metric-field">
-            <div class="metric" style="--fill: 84%;"><span class="metric-value">16.8</span><span class="metric-label">CPM，低于，公司均值 42%</span></div>
-            <div class="metric" style="--fill: 72%;"><span class="metric-value">$0.72</span><span class="metric-label">CPC，低于，公司均值 32%</span></div>
-            <div class="metric" style="--fill: 92%;"><span class="metric-value">4.77</span><span class="metric-label">Purchase ROAS，公司均值的 2.45 倍</span></div>
+            <div class="metric" style="--fill: 96%;"><span class="metric-value">5.78</span><span class="metric-label">Purchase ROAS，公司均值的 3 倍</span></div>
           </div>
         </div>
-        <div class="scene-stage carousel-shell">
-          <div class="carousel-track" id="carouselTrack">
-            <div class="carousel-slide"><button type="button" data-modal-src="social-media/Emotional Independence_轮播图_01.png"><img src="social-media/Emotional Independence_轮播图_01.png" alt="Emotional Independence 轮播图 01"></button></div>
-            <div class="carousel-slide"><button type="button" data-modal-src="social-media/Emotional Independence_轮播图_02.png"><img src="social-media/Emotional Independence_轮播图_02.png" alt="Emotional Independence 轮播图 02"></button></div>
-            <div class="carousel-slide"><button type="button" data-modal-src="social-media/Emotional Independence_轮播图_03.png"><img src="social-media/Emotional Independence_轮播图_03.png" alt="Emotional Independence 轮播图 03"></button></div>
-          </div>
-          <div class="carousel-controls">
-            <div class="carousel-dots" aria-label="轮播图分页">
-              <button class="carousel-dot is-active" type="button" data-slide="0" aria-label="第1张"></button>
-              <button class="carousel-dot" type="button" data-slide="1" aria-label="第2张"></button>
-              <button class="carousel-dot" type="button" data-slide="2" aria-label="第3张"></button>
-            </div>
-            <div class="carousel-arrows">
-              <button class="carousel-button" type="button" data-carousel="-1" aria-label="上一张">‹</button>
-              <button class="carousel-button" type="button" data-carousel="1" aria-label="下一张">›</button>
-            </div>
+        <div class="scene-stage tvc-stack">
+          <div class="video-duo">
+            <div class="media-sound-frame"><div class="media contain" data-media-state="pending"><span class="media-label">TVC_1</span><video controls playsinline muted preload="none"><source data-src="videos/Meta-GentleBands-TVC-1.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
+            <div class="media-sound-frame"><div class="media contain" data-media-state="pending"><span class="media-label">TVC_2</span><video controls playsinline muted preload="none"><source data-src="videos/Meta-GentleBands-TVC-2.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="scene" id="case-kol" data-loading-group="deferred" data-title="KOL素材 内容策划+剪辑" data-accent="#ff5b6c" data-hot="#49f3ff" data-bg="#0e0712" data-bg2="#2d0d2c" data-screen-label="09">
+    <section class="scene" id="case-kol" data-title="KOL素材 内容策划+剪辑" data-accent="#ff5b6c" data-hot="#49f3ff" data-bg="#0e0712" data-bg2="#2d0d2c" data-screen-label="07">
       <div class="scene__inner">
         <div class="scene-copy">
           <span class="scene-kicker">KOL Co-create</span>
@@ -3960,47 +3935,14 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
         <div class="scene-stage kol-grid">
           <div class="kol-main">
             <button class="media contain" type="button" data-modal-src="KOL/TikTok-iLAND-KOL-播放量.png"><span class="media-label">播放量</span><img src="KOL/TikTok-iLAND-KOL-播放量.png" alt="TikTok iLAND KOL 播放量截图"></button>
-            <div class="media-sound-frame"><div class="media phone-media contain" data-media-state="pending"><span class="media-label">合作视频</span><video controls playsinline muted preload="none"><source src="KOL/TikTok-iLAND-KOL-合作视频.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
+            <div class="media-sound-frame"><div class="media phone-media contain" data-media-state="pending"><span class="media-label">合作视频</span><video controls playsinline muted preload="none"><source data-src="KOL/TikTok-iLAND-KOL-合作视频.mp4" type="video/mp4"></video><span class="media-state" aria-live="polite"></span></div><span class="sound-hint">默认静音，建议开声观看 <span aria-hidden="true">↑</span></span></div>
           </div>
           <button class="media contain kol-engagement" type="button" data-modal-src="KOL/TikTok-iLAND-KOL-互动量.png"><span class="media-label">互动量</span><img src="KOL/TikTok-iLAND-KOL-互动量.png" alt="TikTok iLAND KOL 互动量截图"></button>
         </div>
       </div>
     </section>
 
-    <section class="scene" id="case-visual" data-title="iLAND 跨平台封面图" data-accent="#fff1d6" data-hot="#a77dff" data-bg="#0d0a13" data-bg2="#271d37" data-screen-label="10">
-      <div class="scene__inner">
-        <div class="scene-copy">
-          <span class="scene-kicker">Cover System</span>
-          <h2 class="scene-title long" data-ghost="iLAND 封面图">iLAND 跨平台封面图</h2>
-        </div>
-        <div class="scene-stage visual-carousel-shell">
-          <div class="carousel-track visual-track" id="visualCarouselTrack">
-            <div class="carousel-slide"><button type="button" data-modal-src="social-media/iLAND-1.jpg"><span class="media-label">01</span><img src="social-media/iLAND-1.jpg" alt="iLAND 1"></button></div>
-            <div class="carousel-slide"><button type="button" data-modal-src="social-media/iLAND-2.jpg"><span class="media-label">02</span><img src="social-media/iLAND-2.jpg" alt="iLAND 2"></button></div>
-            <div class="carousel-slide"><button type="button" data-modal-src="social-media/iLAND-3.jpg"><span class="media-label">03</span><img src="social-media/iLAND-3.jpg" alt="iLAND 3"></button></div>
-            <div class="carousel-slide"><button type="button" data-modal-src="social-media/iLAND-4.png"><span class="media-label">04</span><img src="social-media/iLAND-4.png" alt="iLAND 4"></button></div>
-            <div class="carousel-slide"><button type="button" data-modal-src="social-media/iLAND-5.jpg"><span class="media-label">05</span><img src="social-media/iLAND-5.jpg" alt="iLAND 5"></button></div>
-            <div class="carousel-slide"><button type="button" data-modal-src="social-media/iLAND-6.png"><span class="media-label">06</span><img src="social-media/iLAND-6.png" alt="iLAND 6"></button></div>
-          </div>
-          <div class="carousel-controls">
-            <div class="carousel-dots visual-dots" aria-label="封面图分页">
-              <button class="carousel-dot visual-dot is-active" type="button" data-visual-carousel="0" aria-label="第1张"></button>
-              <button class="carousel-dot visual-dot" type="button" data-visual-carousel="1" aria-label="第2张"></button>
-              <button class="carousel-dot visual-dot" type="button" data-visual-carousel="2" aria-label="第3张"></button>
-              <button class="carousel-dot visual-dot" type="button" data-visual-carousel="3" aria-label="第4张"></button>
-              <button class="carousel-dot visual-dot" type="button" data-visual-carousel="4" aria-label="第5张"></button>
-              <button class="carousel-dot visual-dot" type="button" data-visual-carousel="5" aria-label="第6张"></button>
-            </div>
-            <div class="carousel-arrows">
-              <button class="carousel-button" type="button" data-visual-carousel="-1" aria-label="上一张">‹</button>
-              <button class="carousel-button" type="button" data-visual-carousel="1" aria-label="下一张">›</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="scene" id="case-community" data-title="朱亦凡" data-accent="#ffd2a6" data-hot="#d49c7d" data-bg="#221719" data-bg2="#50312b" data-screen-label="11">
+    <section class="scene" id="case-community" data-title="朱亦凡" data-accent="#ded0ff" data-hot="#9881c7" data-bg="#201631" data-bg2="#35254d" data-screen-label="08">
       <div class="scene__inner full end-scene">
         <div class="end-shell">
           <div class="end-rings" aria-hidden="true"></div>
@@ -4042,13 +3984,14 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
       let carouselIndex = 0;
       let visualCarouselIndex = 0;
       const videos = Array.from(document.querySelectorAll(".scene video"));
-      const priorityScenes = Array.from(document.querySelectorAll('[data-loading-group="priority"]'));
-      const deferredScenes = Array.from(document.querySelectorAll('[data-loading-group="deferred"]'));
-      const priorityVideos = priorityScenes.flatMap((scene) => Array.from(scene.querySelectorAll("video")));
-      const deferredVideos = deferredScenes.flatMap((scene) => Array.from(scene.querySelectorAll("video")));
-      const finishedPriorityVideos = new Set();
-      let deferredLoadingReleased = false;
-      let loadingStarted = false;
+      const leadVideos = ["#family-hotel #film", "#hotel-escape"].map((selector) =>
+        document.querySelector(`${selector} video`));
+      const tvcVideos = videos.filter((video) => video.closest("#case-tvc"));
+      const videoQueue = [...leadVideos, ...videos.filter((video) =>
+        !leadVideos.includes(video) && !tvcVideos.includes(video)), ...tvcVideos];
+      let nextVideoIndex = 0;
+      let loadingVideo = null;
+      let videoTimeout;
       const preparedVideos = new Set();
 
       scenes.forEach((scene, index) => {
@@ -4085,9 +4028,7 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
         statusProgress.style.setProperty("--progress", `${((activeIndex + 1) / scenes.length) * 100}%`);
         applySceneTheme(activeScene);
         history.replaceState(null, "", `#${activeScene.id}`);
-        if (loadingStarted) {
-          updateVideoPlayback();
-        }
+        updateVideoPlayback();
       }
 
       function goTo(index) {
@@ -4146,34 +4087,49 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
         if (label) label.textContent = message;
       }
 
-      function maybeReleaseDeferredLoading() {
-        if (finishedPriorityVideos.size === priorityVideos.length) {
-          releaseDeferredLoading();
+      function advancesWhenPlayable(video) {
+        return video.closest("#case-tvc, #case-aigc .process-media") !== null;
+      }
+
+      function checkVideoCompletion(video) {
+        if (loadingVideo !== video || video.readyState < HTMLMediaElement.HAVE_FUTURE_DATA) return;
+        window.clearTimeout(videoTimeout);
+        const ranges = video.buffered;
+        if (advancesWhenPlayable(video) || (Number.isFinite(video.duration) &&
+            ranges.length === 1 && ranges.start(0) <= 0.1 && ranges.end(0) >= video.duration - 0.1)) {
+          finishLoading(video);
         }
       }
 
-      function prepareVideo(video) {
-        if (preparedVideos.has(video)) return;
-        preparedVideos.add(video);
-        video.playsInline = true;
-        video.muted = true;
-        video.preload = "auto";
-        updateVideoState(video, "loading", "视频加载中…");
+      function retryOrAdvance(video) {
+        if (loadingVideo !== video) return;
+        window.clearTimeout(videoTimeout);
+        if (advancesWhenPlayable(video)) {
+          finishLoading(video);
+          return;
+        }
+        updateVideoState(video, "loading", "正在重新加载视频…");
+        videoTimeout = window.setTimeout(() => retryOrAdvance(video), 25000);
         video.load();
       }
 
-      function releaseDeferredLoading() {
-        if (deferredLoadingReleased) return;
-        deferredLoadingReleased = true;
-        deferredVideos.forEach(prepareVideo);
-        updateVideoPlayback();
+      function loadNextVideo() {
+        if (loadingVideo || nextVideoIndex >= videoQueue.length) return;
+        const video = videoQueue[nextVideoIndex++];
+        loadingVideo = video;
+        preparedVideos.add(video);
+        video.preload = "auto";
+        updateVideoState(video, "loading", "视频加载中…");
+        videoTimeout = window.setTimeout(() => retryOrAdvance(video), 25000);
+        video.src = video.dataset.src || video.querySelector("source[data-src]").dataset.src;
+        video.load();
       }
 
-      function startPriorityLoading() {
-        videos.filter((video) => !deferredVideos.includes(video)).forEach(prepareVideo);
-        loadingStarted = true;
-        maybeReleaseDeferredLoading();
-        updateVideoPlayback();
+      function finishLoading(video) {
+        if (loadingVideo !== video) return;
+        window.clearTimeout(videoTimeout);
+        loadingVideo = null;
+        loadNextVideo();
       }
 
       function updateVideoPlayback() {
@@ -4186,7 +4142,7 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
             }
             return;
           }
-          prepareVideo(video);
+          if (!preparedVideos.has(video)) return;
           if (video.error || video.readyState < HTMLMediaElement.HAVE_CURRENT_DATA) return;
           video.playsInline = true;
           video.play().then(() => {
@@ -4200,32 +4156,27 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
       }
 
       videos.forEach((video) => {
-        const isPriority = priorityVideos.includes(video);
-        const onReady = () => {
-          if (!video.error && video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) {
-            if (video.paused) updateVideoState(video, "ready");
-            if (isPriority) {
-              finishedPriorityVideos.add(video);
-              maybeReleaseDeferredLoading();
-            }
-            if (loadingStarted) updateVideoPlayback();
-          }
-        };
-        video.addEventListener("loadeddata", onReady);
-        video.addEventListener("canplay", onReady);
+        video.addEventListener("canplay", () => {
+          if (video.paused) updateVideoState(video, "ready");
+          checkVideoCompletion(video);
+          updateVideoPlayback();
+        });
+        for (const event of ["progress", "suspend", "canplaythrough", "timeupdate"]) {
+          video.addEventListener(event, () => checkVideoCompletion(video));
+        }
         video.addEventListener("error", () => {
-          updateVideoState(video, "error", "当前网络加载较慢，请尝试开启海外网络后刷新");
-          if (isPriority) {
-            finishedPriorityVideos.add(video);
-            maybeReleaseDeferredLoading();
-          }
+          updateVideoState(video, "error", "视频加载失败，请刷新后重试");
+          if (loadingVideo !== video) return;
+          window.clearTimeout(videoTimeout);
+          if (advancesWhenPlayable(video)) finishLoading(video);
+          else videoTimeout = window.setTimeout(() => retryOrAdvance(video), 1000);
         });
       });
 
       const hotel = document.getElementById('family-hotel');
       const hotelScroll = hotel.querySelector('.fh-scroll');
       function openHotelAnchor() {
-        if (!['#film','#breakdown','#iteration','#explorations'].includes(location.hash)) return false;
+        if (!['#film','#breakdown','#explorations'].includes(location.hash)) return false;
         const target = hotel.querySelector(location.hash);
         setActive(scenes.indexOf(hotel));
         requestAnimationFrame(() => { hotelScroll.scrollTop += target.getBoundingClientRect().top - hotelScroll.getBoundingClientRect().top - 58; });
@@ -4361,23 +4312,6 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
       });
       modalClose.addEventListener("click", closeModal);
 
-      const carouselTrack = document.getElementById("carouselTrack");
-      const carouselDots = Array.from(document.querySelectorAll(".carousel-dot"));
-      function updateCarousel(index) {
-        carouselIndex = (index + carouselDots.length) % carouselDots.length;
-        carouselTrack.style.transform = `translateX(${-carouselIndex * 100}%)`;
-        carouselDots.forEach((dot, dotIndex) => {
-          dot.classList.toggle("is-active", dotIndex === carouselIndex);
-        });
-      }
-
-      document.querySelectorAll("[data-carousel]").forEach((button) => {
-        button.addEventListener("click", () => updateCarousel(carouselIndex + Number(button.dataset.carousel)));
-      });
-      carouselDots.forEach((dot) => {
-        dot.addEventListener("click", () => updateCarousel(Number(dot.dataset.slide)));
-      });
-
       const visualCarouselTrack = document.getElementById("visualCarouselTrack");
       const visualDots = Array.from(document.querySelectorAll(".visual-dot"));
       const visualSlides = visualCarouselTrack ? Array.from(visualCarouselTrack.querySelectorAll(".carousel-slide")) : [];
@@ -4428,8 +4362,7 @@ body:has(#hero.is-active) .ambient::after,body:has(#hero.is-active) .grain{opaci
 
       const hashIndex = scenes.findIndex((scene) => `#${scene.id}` === window.location.hash);
       if (!openHotelAnchor()) setActive(hashIndex >= 0 ? hashIndex : activeIndex);
-      startPriorityLoading();
-      updateCarousel(0);
+      loadNextVideo();
       updateVisualCarousel(0);
     })();
   </script>
